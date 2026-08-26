@@ -211,20 +211,14 @@ else:
 # Crée une liste vide. Demande à l'utilisateur d'entrer 3 tâches une par une (avec input()), ajoute-les à la liste, puis affiche toutes les tâches numérotées.
 
 
-mini_agenda=[]
-
-if len(mini_agenda)<2:
-    for i in range(0,2):
-        mini_agenda.append
-    else:
-        print(mini_agenda)
-
 
 mini_agenda=[]
 
 for i in range(3):
-        tache_entree=input("entre une tâche")
+        tache_entree=input("entre une tâche : ")
         mini_agenda.append(tache_entree)
         
 for i in range(len(mini_agenda)):
-    print(i+1, mini_agenda[i])
+    print(i+1,"–", mini_agenda[i])
+
+    
